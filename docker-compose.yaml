@@ -1,6 +1,4 @@
 
-
-#2 Block
 services:
   api-server:
     image: hfs7/grid-sentinel-api:v1.0
@@ -29,7 +27,7 @@ services:
 
     networks:
       - grid-network
-#3 Block
+      
 networks:
   grid-network:
     driver: bridge
