@@ -38,9 +38,9 @@ When developing a similar system, structure your `main.py` using these core pill
 ### 1. Environment Configuration
 Create a local `.env` file in the root directory (Do **NOT** commit this to Git):
 ```env
-SECRET_USER=transformer_admin
-SECRET_PASS=your_secure_password
-SECRET_DB=telemetry_db
+SECURE_USER=transformer_admin
+SECURE_PASS=your_secure_password
+SECURE_DB=telemetry_db
 
 ```
 
